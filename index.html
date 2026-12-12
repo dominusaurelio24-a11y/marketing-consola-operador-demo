@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empleado digital de Marketing — consola del operador (demo)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="badge">DEMO FICTICIA · datos inventados para demostracion</p>
+  <h1 data-es="Empleado digital de Marketing — consola del operador (demo)" data-en="Digital Marketing Employee — operator console (demo)">Empleado digital de Marketing — consola del operador (demo)</h1>
+  <p data-es="Mide que funciono, propone temas y formatos, y responde preguntas de la audiencia desde una base demo." data-en="Measures what worked, proposes topics and formats, and answers audience questions from a demo base.">Mide que funciono, propone temas y formatos, y responde preguntas de la audiencia desde una base demo.</p>
+  <button id="langToggle" type="button">EN</button>
+  <p id="status" role="status">Cargando medicion demo...</p>
+</header>
+<main>
+  <section aria-labelledby="h-medicion">
+    <h2 id="h-medicion" data-es="1 · Medicion" data-en="1 · Measurement">1 · Medicion</h2>
+    <div id="cards" class="cards"></div>
+    <div class="tablewrap"><table>
+      <thead><tr><th>#</th><th>Publicacion demo</th><th>Plataforma</th><th>Formato</th><th>Tema</th><th>Vistas</th><th>Me gusta</th><th>Comentarios</th><th>Compartidos</th><th>Guardados</th><th>Interaccion %</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </section>
+  <section aria-labelledby="h-propuestas">
+    <h2 id="h-propuestas" data-es="2 · Propuestas de temas y formatos" data-en="2 · Topic and format proposals">2 · Propuestas de temas y formatos</h2>
+    <div id="proposals" class="grid"></div>
+  </section>
+  <section aria-labelledby="h-preguntas">
+    <h2 id="h-preguntas" data-es="3 · Preguntas de la audiencia" data-en="3 · Audience questions">3 · Preguntas de la audiencia</h2>
+    <p>Prueba: «¿Que temas miden?», «¿Cual es el mejor formato?», «What platforms do you measure?» o una pregunta fuera de la base demo.</p>
+    <label for="question">Pregunta</label>
+    <div class="askrow">
+      <input id="question" type="text" placeholder="Escribe una pregunta de la audiencia (demo)" autocomplete="off">
+      <button id="askBtn" type="button">Responder</button>
+    </div>
+    <div id="answer" class="answer" aria-live="polite">Sin respuesta todavia.</div>
+  </section>
+</main>
+<footer>Consola del operador · demo ficticia · sin precios reales, sin testimonios, sin contacto real publicado.</footer>
+<script>window.BACKEND_URL = "";</script>
+<script src="app.js"></script>
+</body>
+</html>
